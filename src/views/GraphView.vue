@@ -1,0 +1,1 @@
+<template><div><h2>知识图谱</h2><p style="color:#888;margin-top:8px">（图谱可视化页面）</p></div></template>

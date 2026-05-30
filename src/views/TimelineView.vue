@@ -1,0 +1,1 @@
+<template><div><h2>文物时间轴</h2><p style="color:#888;margin-top:8px">（时间轴页面）</p></div></template>

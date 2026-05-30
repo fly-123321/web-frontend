@@ -1,0 +1,1 @@
+<template><div><h2>统计看板</h2><p style="color:#888;margin-top:8px">（统计看板页面）</p></div></template>
